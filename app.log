@@ -1,0 +1,200 @@
+2025-10-04 12:39:34 | INFO     | src.data.database.vector_store:__init__ | Initializing vector store: documents
+2025-10-04 12:39:35 | INFO     | src.models.embeddings:__init__ | Loading embedding model: all-MiniLM-L6-v2
+2025-10-04 12:41:21 | INFO     | src.models.embeddings:__init__ | Embedding model loaded. Dimension: 384
+2025-10-04 12:41:21 | INFO     | src.data.database.vector_store:__init__ | Vector store ready. Documents: 0
+2025-10-04 12:41:25 | ERROR    | src.models.llm:__init__ | Cannot connect to Ollama at http://localhost:11434: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/tags (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002324DFC7CB0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-04 12:41:25 | ERROR    | src.api.routes:<module> | Failed to initialize components: Ollama not accessible: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/tags (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002324DFC7CB0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-04 12:41:26 | INFO     | __main__:main | Starting RAG System API Server...
+2025-10-04 12:41:26 | INFO     | __main__:main | Host: 0.0.0.0
+2025-10-04 12:41:26 | INFO     | __main__:main | Port: 8000
+2025-10-04 12:41:26 | INFO     | __main__:main | Ollama Model: mistral
+2025-10-04 12:41:26 | INFO     | src.api.server:create_app | FastAPI application created successfully
+2025-10-04 12:52:52 | INFO     | src.data.database.vector_store:__init__ | Initializing vector store: documents
+2025-10-04 12:52:53 | INFO     | src.models.embeddings:__init__ | Loading embedding model: all-MiniLM-L6-v2
+2025-10-04 12:52:57 | INFO     | src.models.embeddings:__init__ | Embedding model loaded. Dimension: 384
+2025-10-04 12:52:57 | INFO     | src.data.database.vector_store:__init__ | Vector store ready. Documents: 0
+2025-10-04 12:52:59 | INFO     | src.models.llm:__init__ | Ollama LLM initialized: mistral
+2025-10-04 12:52:59 | INFO     | src.api.routes:<module> | All components initialized successfully
+2025-10-04 12:52:59 | INFO     | __main__:main | Starting RAG System API Server...
+2025-10-04 12:52:59 | INFO     | __main__:main | Host: 0.0.0.0
+2025-10-04 12:52:59 | INFO     | __main__:main | Port: 8000
+2025-10-04 12:52:59 | INFO     | __main__:main | Ollama Model: mistral
+2025-10-04 12:52:59 | INFO     | src.api.server:create_app | FastAPI application created successfully
+2025-10-04 13:08:38 | INFO     | src.api.routes:query_rag | Processing query: I am 25 years old and have 120k annual salary. Give me investment advice for future
+2025-10-04 13:08:38 | INFO     | src.data.database.vector_store:search | Searching for: 'I am 25 years old and have 120k annual salary. Give me investment advice for future' (top_k=5)
+2025-10-04 13:08:41 | INFO     | src.data.database.vector_store:search | Found 0 results
+2025-10-04 13:22:11 | INFO     | src.api.routes:query_rag | Processing query: give me investment advice
+2025-10-04 13:22:11 | INFO     | src.data.database.vector_store:search | Searching for: 'give me investment advice' (top_k=5)
+2025-10-04 13:22:11 | INFO     | src.data.database.vector_store:search | Found 0 results
+2025-10-04 13:25:10 | ERROR    | src.api.routes:upload_document | Upload error: 'utf-8' codec can't decode byte 0xe2 in position 10: invalid continuation byte
+2025-10-04 15:50:33 | INFO     | src.data.database.vector_store:__init__ | Initializing vector store: documents
+2025-10-04 17:03:43 | INFO     | src.models.embeddings:__init__ | Loading embedding model: all-MiniLM-L6-v2
+2025-10-04 17:04:05 | INFO     | src.models.embeddings:__init__ | Embedding model loaded. Dimension: 384
+2025-10-04 17:04:07 | INFO     | src.data.database.vector_store:__init__ | Vector store ready. Documents: 0
+2025-10-04 17:04:11 | ERROR    | src.models.llm:__init__ | Cannot connect to Ollama at http://localhost:11434: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/tags (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000020D56D41FD0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-04 17:04:11 | ERROR    | src.api.routes:<module> | Failed to initialize components: Ollama not accessible: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/tags (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000020D56D41FD0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-04 17:04:11 | INFO     | __main__:main | Starting RAG System API Server...
+2025-10-04 17:04:11 | INFO     | __main__:main | Host: 0.0.0.0
+2025-10-04 17:04:11 | INFO     | __main__:main | Port: 8000
+2025-10-04 17:04:11 | INFO     | __main__:main | Ollama Model: mistral
+2025-10-04 17:04:11 | INFO     | src.api.server:create_app | FastAPI application created successfully
+2025-10-04 17:05:49 | INFO     | src.data.database.vector_store:__init__ | Initializing vector store: documents
+2025-10-04 17:05:49 | INFO     | src.models.embeddings:__init__ | Loading embedding model: all-MiniLM-L6-v2
+2025-10-04 17:05:56 | INFO     | src.models.embeddings:__init__ | Embedding model loaded. Dimension: 384
+2025-10-04 17:05:56 | INFO     | src.data.database.vector_store:__init__ | Vector store ready. Documents: 0
+2025-10-04 17:06:03 | ERROR    | src.models.llm:__init__ | Cannot connect to Ollama at http://localhost:11434: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=5)
+2025-10-04 17:06:03 | ERROR    | src.api.routes:<module> | Failed to initialize components: Ollama not accessible: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=5)
+2025-10-04 17:06:03 | INFO     | __main__:main | Starting RAG System API Server...
+2025-10-04 17:06:03 | INFO     | __main__:main | Host: 0.0.0.0
+2025-10-04 17:06:03 | INFO     | __main__:main | Port: 8000
+2025-10-04 17:06:03 | INFO     | __main__:main | Ollama Model: mistral
+2025-10-04 17:06:03 | INFO     | src.api.server:create_app | FastAPI application created successfully
+2025-10-04 17:13:34 | ERROR    | src.api.routes:upload_document | Upload error: 'NoneType' object has no attribute 'process_file'
+2025-10-04 17:20:07 | ERROR    | src.api.routes:upload_document | Upload error: 'NoneType' object has no attribute 'process_file'
+2025-10-04 17:20:19 | ERROR    | src.api.routes:upload_document | Upload error: 'NoneType' object has no attribute 'process_file'
+2025-10-04 17:21:56 | ERROR    | src.api.routes:upload_directory | Directory upload error: 'NoneType' object has no attribute 'process_directory'
+2025-10-04 17:22:00 | ERROR    | src.api.routes:upload_directory | Directory upload error: 'NoneType' object has no attribute 'process_directory'
+2025-10-04 19:43:30 | INFO     | src.data.database.vector_store:__init__ | Initializing vector store: documents
+2025-10-04 19:43:34 | INFO     | src.models.embeddings:__init__ | Loading embedding model: all-MiniLM-L6-v2
+2025-10-04 19:43:44 | INFO     | src.models.embeddings:__init__ | Embedding model loaded. Dimension: 384
+2025-10-04 19:43:45 | INFO     | src.data.database.vector_store:__init__ | Vector store ready. Documents: 0
+2025-10-04 19:43:48 | INFO     | src.models.llm:__init__ | Ollama LLM initialized: mistral
+2025-10-04 19:43:48 | INFO     | src.api.routes:<module> | All components initialized successfully
+2025-10-04 19:43:48 | INFO     | __main__:main | Starting RAG System API Server...
+2025-10-04 19:43:48 | INFO     | __main__:main | Host: 0.0.0.0
+2025-10-04 19:43:48 | INFO     | __main__:main | Port: 8000
+2025-10-04 19:43:48 | INFO     | __main__:main | Ollama Model: mistral
+2025-10-04 19:43:48 | INFO     | src.api.server:create_app | FastAPI application created successfully
+2025-10-04 19:54:50 | INFO     | src.data.database.vector_store:__init__ | Initializing vector store: documents
+2025-10-04 19:54:50 | INFO     | src.models.embeddings:__init__ | Loading embedding model: all-MiniLM-L6-v2
+2025-10-04 19:54:54 | INFO     | src.models.embeddings:__init__ | Embedding model loaded. Dimension: 384
+2025-10-04 19:54:54 | INFO     | src.data.database.vector_store:__init__ | Vector store ready. Documents: 0
+2025-10-04 19:54:56 | INFO     | src.models.llm:__init__ | Ollama LLM initialized: mistral
+2025-10-04 19:54:56 | INFO     | src.api.routes:<module> | All components initialized successfully
+2025-10-04 19:54:56 | INFO     | __main__:main | Starting RAG System API Server...
+2025-10-04 19:54:56 | INFO     | __main__:main | Host: 0.0.0.0
+2025-10-04 19:54:56 | INFO     | __main__:main | Port: 8000
+2025-10-04 19:54:56 | INFO     | __main__:main | Ollama Model: mistral
+2025-10-04 19:54:56 | INFO     | src.api.server:create_app | FastAPI application created successfully
+2025-10-04 19:55:09 | INFO     | src.api.routes:query_rag | Processing query: You are 25 years old and earn 120k per year. Give me investment advice for next 25 years
+2025-10-04 19:55:09 | INFO     | src.data.database.vector_store:search | Searching for: 'You are 25 years old and earn 120k per year. Give me investment advice for next 25 years' (top_k=5)
+2025-10-04 19:55:12 | INFO     | src.data.database.vector_store:search | Found 0 results
+2025-10-04 20:14:21 | ERROR    | src.api.routes:upload_document | Upload error: 'utf-8' codec can't decode byte 0xd3 in position 10: invalid continuation byte
+2025-10-04 20:14:36 | ERROR    | src.api.routes:upload_document | Upload error: 'utf-8' codec can't decode byte 0xd3 in position 10: invalid continuation byte
+2025-10-04 20:18:13 | INFO     | src.api.routes:query_rag | Processing query: ou are 25 years old and earn 120k per year. Give me investment advice for next 25 years
+2025-10-04 20:18:13 | INFO     | src.data.database.vector_store:search | Searching for: 'ou are 25 years old and earn 120k per year. Give me investment advice for next 25 years' (top_k=5)
+2025-10-04 20:18:14 | INFO     | src.data.database.vector_store:search | Found 0 results
+2025-10-04 20:43:09 | ERROR    | src.api.routes:upload_document | Upload error: 'utf-8' codec can't decode byte 0xd3 in position 10: invalid continuation byte
+2025-10-04 20:52:29 | INFO     | src.data.processors.tabular_processor:process_file | Processing: coin_Aave.csv
+2025-10-04 20:52:33 | INFO     | src.data.processors.tabular_processor:process_file | Created 29 chunks from coin_Aave.csv
+2025-10-04 20:52:33 | INFO     | src.data.processors.tabular_processor:process_file | Processing: coin_BinanceCoin.csv
+2025-10-04 20:52:34 | INFO     | src.data.processors.tabular_processor:process_file | Created 146 chunks from coin_BinanceCoin.csv
+2025-10-04 20:52:34 | INFO     | src.data.processors.tabular_processor:process_file | Processing: Household spending, current price, seasonally adjusted estimate.xlsx
+2025-10-04 20:52:34 | ERROR    | src.data.processors.tabular_processor:process_directory | Failed to process Household spending, current price, seasonally adjusted estimate.xlsx: Missing optional dependency 'openpyxl'.  Use pip or conda to install openpyxl.
+2025-10-04 20:52:34 | INFO     | src.data.processors.tabular_processor:process_file | Processing: June quarter key figures, percentage changes (a).csv
+2025-10-04 20:52:35 | INFO     | src.data.processors.tabular_processor:process_file | Created 4 chunks from June quarter key figures, percentage changes (a).csv
+2025-10-04 20:52:35 | INFO     | src.data.processors.tabular_processor:process_file | Processing: Net financial investment (net lending (+) _ borrowing (-)).csv
+2025-10-04 20:52:35 | INFO     | src.data.processors.tabular_processor:process_file | Created 7 chunks from Net financial investment (net lending (+) _ borrowing (-)).csv
+2025-10-04 20:52:35 | INFO     | src.data.processors.tabular_processor:process_directory | Processed 186 total chunks from directory
+2025-10-04 20:52:35 | INFO     | src.data.database.vector_store:add_documents | Adding 186 documents to vector store
+2025-10-04 20:53:11 | INFO     | src.data.database.vector_store:add_documents | Successfully added 186 documents
+2025-10-04 20:54:01 | INFO     | src.api.routes:query_rag | Processing query: My age is 25. I earn 120000. Give me investment advice for next 25 years 
+2025-10-04 20:54:01 | INFO     | src.data.database.vector_store:search | Searching for: 'My age is 25. I earn 120000. Give me investment advice for next 25 years ' (top_k=5)
+2025-10-04 20:54:08 | INFO     | src.data.database.vector_store:search | Found 5 results
+2025-10-04 20:54:08 | INFO     | src.api.routes:query_rag | Context prepared: 1312 characters
+2025-10-04 20:54:08 | INFO     | src.models.llm:generate_response | Sending request to Ollama...
+2025-10-04 20:57:10 | ERROR    | src.models.llm:generate_response | Ollama request timed out
+2025-10-04 20:57:10 | INFO     | src.api.routes:query_rag | Query completed successfully
+2025-10-04 20:58:51 | INFO     | src.api.routes:query_rag | Processing query: My age is 25. I earn 120000. Give me investment advice for next 25 years 
+2025-10-04 20:58:51 | INFO     | src.data.database.vector_store:search | Searching for: 'My age is 25. I earn 120000. Give me investment advice for next 25 years ' (top_k=5)
+2025-10-04 20:58:51 | INFO     | src.data.database.vector_store:search | Found 5 results
+2025-10-04 20:58:51 | INFO     | src.api.routes:query_rag | Context prepared: 1312 characters
+2025-10-04 20:58:51 | INFO     | src.models.llm:generate_response | Sending request to Ollama...
+2025-10-04 21:01:53 | ERROR    | src.models.llm:generate_response | Ollama request timed out
+2025-10-04 21:01:53 | INFO     | src.api.routes:query_rag | Query completed successfully
+2025-10-04 21:01:53 | INFO     | src.api.routes:query_rag | Processing query: You are 25 years old and earn 120000 per year. Give me investment advice for next 25 years
+2025-10-04 21:01:53 | INFO     | src.data.database.vector_store:search | Searching for: 'You are 25 years old and earn 120000 per year. Give me investment advice for next 25 years' (top_k=5)
+2025-10-04 21:01:53 | INFO     | src.data.database.vector_store:search | Found 5 results
+2025-10-04 21:01:53 | INFO     | src.api.routes:query_rag | Context prepared: 1312 characters
+2025-10-04 21:01:53 | INFO     | src.models.llm:generate_response | Sending request to Ollama...
+2025-10-04 21:03:39 | INFO     | src.models.llm:generate_response | Response generated successfully
+2025-10-04 21:03:39 | INFO     | src.api.routes:query_rag | Query completed successfully
+2025-10-04 21:10:12 | INFO     | src.api.routes:query_rag | Processing query: You are 25 year old earning 120000 per year. Give me investment advice for next 25 years.
+2025-10-04 21:10:12 | INFO     | src.data.database.vector_store:search | Searching for: 'You are 25 year old earning 120000 per year. Give me investment advice for next 25 years.' (top_k=5)
+2025-10-04 21:10:12 | INFO     | src.data.database.vector_store:search | Found 5 results
+2025-10-04 21:10:12 | INFO     | src.api.routes:query_rag | Context prepared: 1312 characters
+2025-10-04 21:10:12 | INFO     | src.models.llm:generate_response | Sending request to Ollama...
+2025-10-04 21:13:14 | ERROR    | src.models.llm:generate_response | Ollama request timed out
+2025-10-04 21:13:14 | INFO     | src.api.routes:query_rag | Query completed successfully
+2025-10-04 21:13:34 | INFO     | src.api.routes:query_rag | Processing query: You are 25 year old earning 120000 per year. Give me investment advice for next 25 years.
+2025-10-04 21:13:34 | INFO     | src.data.database.vector_store:search | Searching for: 'You are 25 year old earning 120000 per year. Give me investment advice for next 25 years.' (top_k=5)
+2025-10-04 21:13:35 | INFO     | src.data.database.vector_store:search | Found 5 results
+2025-10-04 21:13:35 | INFO     | src.api.routes:query_rag | Context prepared: 1312 characters
+2025-10-04 21:13:35 | INFO     | src.models.llm:generate_response | Sending request to Ollama...
+2025-10-04 21:15:29 | INFO     | src.models.llm:generate_response | Response generated successfully
+2025-10-04 21:15:29 | INFO     | src.api.routes:query_rag | Query completed successfully
+2025-10-04 21:22:18 | INFO     | src.api.routes:query_rag | Processing query: I am 25 year old earning 120000 per year. Give me investment advice for next 25 years.
+2025-10-04 21:22:18 | INFO     | src.data.database.vector_store:search | Searching for: 'I am 25 year old earning 120000 per year. Give me investment advice for next 25 years.' (top_k=5)
+2025-10-04 21:22:18 | INFO     | src.data.database.vector_store:search | Found 5 results
+2025-10-04 21:22:18 | INFO     | src.api.routes:query_rag | Context prepared: 1312 characters
+2025-10-04 21:22:18 | INFO     | src.models.llm:generate_response | Sending request to Ollama...
+2025-10-04 21:25:20 | ERROR    | src.models.llm:generate_response | Ollama request timed out
+2025-10-04 21:25:20 | INFO     | src.api.routes:query_rag | Query completed successfully
+2025-10-04 21:31:11 | INFO     | src.api.routes:query_rag | Processing query: I am 25 year old earning 120000 per year. Give me investment advice for next 25 years.
+2025-10-04 21:31:12 | INFO     | src.data.database.vector_store:search | Searching for: 'I am 25 year old earning 120000 per year. Give me investment advice for next 25 years.' (top_k=5)
+2025-10-04 21:31:12 | INFO     | src.data.database.vector_store:search | Found 5 results
+2025-10-04 21:31:12 | INFO     | src.api.routes:query_rag | Context prepared: 1312 characters
+2025-10-04 21:31:12 | INFO     | src.models.llm:generate_response | Sending request to Ollama...
+2025-10-04 21:34:14 | ERROR    | src.models.llm:generate_response | Ollama request timed out
+2025-10-04 21:34:14 | INFO     | src.api.routes:query_rag | Query completed successfully
+2025-10-04 21:42:49 | INFO     | src.api.routes:query_rag | Processing query: I am 25 year old earning 120000 per year. Give me investment advice for next 25 years.
+2025-10-04 21:42:49 | INFO     | src.data.database.vector_store:search | Searching for: 'I am 25 year old earning 120000 per year. Give me investment advice for next 25 years.' (top_k=5)
+2025-10-04 21:42:50 | INFO     | src.data.database.vector_store:search | Found 5 results
+2025-10-04 21:42:50 | INFO     | src.api.routes:query_rag | Context prepared: 1312 characters
+2025-10-04 21:42:50 | INFO     | src.models.llm:generate_response | Sending request to Ollama...
+2025-10-04 21:45:52 | ERROR    | src.models.llm:generate_response | Ollama request timed out
+2025-10-04 21:45:52 | INFO     | src.api.routes:query_rag | Query completed successfully
+2025-10-04 22:16:09 | INFO     | src.api.routes:query_rag | Processing query: Provide financial guidance for a 25 year-old earning $10000/month
+2025-10-04 22:16:09 | INFO     | src.data.database.vector_store:search | Searching for: 'Provide financial guidance for a 25 year-old earning $10000/month' (top_k=5)
+2025-10-04 22:16:09 | INFO     | src.data.database.vector_store:search | Found 5 results
+2025-10-04 22:16:09 | INFO     | src.api.routes:query_rag | Context prepared: 1312 characters
+2025-10-04 22:16:09 | INFO     | src.models.llm:generate_response | Sending request to Ollama...
+2025-10-04 22:17:51 | ERROR    | src.models.llm:generate_response | Ollama API error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-10-04 22:17:51 | INFO     | src.api.routes:query_rag | Query completed successfully
+2025-10-04 22:27:32 | INFO     | src.data.database.vector_store:__init__ | Initializing vector store: documents
+2025-10-04 22:27:34 | INFO     | src.models.embeddings:__init__ | Loading embedding model: all-MiniLM-L6-v2
+2025-10-04 22:27:40 | INFO     | src.models.embeddings:__init__ | Embedding model loaded. Dimension: 384
+2025-10-04 22:27:41 | INFO     | src.data.database.vector_store:__init__ | Vector store ready. Documents: 0
+2025-10-04 22:27:44 | INFO     | src.models.llm:__init__ | Ollama LLM initialized: gemma3:1b
+2025-10-04 22:27:44 | INFO     | src.api.routes:<module> | All components initialized successfully
+2025-10-04 22:27:44 | INFO     | __main__:main | Starting RAG System API Server...
+2025-10-04 22:27:44 | INFO     | __main__:main | Host: 0.0.0.0
+2025-10-04 22:27:44 | INFO     | __main__:main | Port: 8000
+2025-10-04 22:27:44 | INFO     | __main__:main | Ollama Model: gemma3:1b
+2025-10-04 22:27:44 | INFO     | src.api.server:create_app | FastAPI application created successfully
+2025-10-04 22:31:04 | INFO     | src.api.routes:query_rag | Processing query: Provide financial guidance for a 25 year-old earning $10000/month
+2025-10-04 22:31:04 | INFO     | src.data.database.vector_store:search | Searching for: 'Provide financial guidance for a 25 year-old earning $10000/month' (top_k=5)
+2025-10-04 22:31:05 | INFO     | src.data.database.vector_store:search | Found 0 results
+2025-10-04 22:32:21 | INFO     | src.api.routes:query_rag | Processing query: Provide financial guidance for a 25 year-old earning $10000/month
+2025-10-04 22:32:21 | INFO     | src.data.database.vector_store:search | Searching for: 'Provide financial guidance for a 25 year-old earning $10000/month' (top_k=5)
+2025-10-04 22:32:21 | INFO     | src.data.database.vector_store:search | Found 0 results
+2025-10-04 22:33:11 | INFO     | src.data.processors.tabular_processor:process_file | Processing: coin_Aave.csv
+2025-10-04 22:33:12 | INFO     | src.data.processors.tabular_processor:process_file | Created 29 chunks from coin_Aave.csv
+2025-10-04 22:33:12 | INFO     | src.data.processors.tabular_processor:process_file | Processing: coin_BinanceCoin.csv
+2025-10-04 22:33:13 | INFO     | src.data.processors.tabular_processor:process_file | Created 146 chunks from coin_BinanceCoin.csv
+2025-10-04 22:33:13 | INFO     | src.data.processors.tabular_processor:process_file | Processing: Household spending, current price, seasonally adjusted estimate.xlsx
+2025-10-04 22:33:13 | ERROR    | src.data.processors.tabular_processor:process_directory | Failed to process Household spending, current price, seasonally adjusted estimate.xlsx: Missing optional dependency 'openpyxl'.  Use pip or conda to install openpyxl.
+2025-10-04 22:33:13 | INFO     | src.data.processors.tabular_processor:process_file | Processing: June quarter key figures, percentage changes (a).csv
+2025-10-04 22:33:13 | INFO     | src.data.processors.tabular_processor:process_file | Created 4 chunks from June quarter key figures, percentage changes (a).csv
+2025-10-04 22:33:13 | INFO     | src.data.processors.tabular_processor:process_file | Processing: Net financial investment (net lending (+) _ borrowing (-)).csv
+2025-10-04 22:33:13 | INFO     | src.data.processors.tabular_processor:process_file | Created 7 chunks from Net financial investment (net lending (+) _ borrowing (-)).csv
+2025-10-04 22:33:13 | INFO     | src.data.processors.tabular_processor:process_directory | Processed 186 total chunks from directory
+2025-10-04 22:33:13 | INFO     | src.data.database.vector_store:add_documents | Adding 186 documents to vector store
+2025-10-04 22:33:30 | INFO     | src.data.database.vector_store:add_documents | Successfully added 186 documents
+2025-10-04 22:33:40 | INFO     | src.api.routes:query_rag | Processing query: Provide financial guidance for a 25 year-old earning $10000/month
+2025-10-04 22:33:40 | INFO     | src.data.database.vector_store:search | Searching for: 'Provide financial guidance for a 25 year-old earning $10000/month' (top_k=5)
+2025-10-04 22:33:40 | INFO     | src.data.database.vector_store:search | Found 5 results
+2025-10-04 22:33:40 | INFO     | src.api.routes:query_rag | Context prepared: 1312 characters
+2025-10-04 22:33:40 | INFO     | src.models.llm:generate_response | Sending request to Ollama...
+2025-10-04 22:34:24 | INFO     | src.models.llm:generate_response | Response generated successfully
+2025-10-04 22:34:24 | INFO     | src.api.routes:query_rag | Query completed successfully
